@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>GLB Inspector</title>
+    <style>
+      body {
+        font-family: -apple-system, sans-serif;
+        margin: 20px;
+        background: #f5f5f5;
+      }
+      h1 {
+        font-size: 20px;
+      }
+      #buttons {
+        margin-bottom: 12px;
+      }
+      #buttons button {
+        margin-right: 6px;
+        margin-bottom: 6px;
+        padding: 6px 12px;
+        cursor: pointer;
+      }
+      #buttons button.active {
+        background: #333;
+        color: white;
+      }
+      #layout {
+        display: flex;
+        gap: 20px;
+        align-items: flex-start;
+      }
+      #canvas-container {
+        width: 600px;
+        height: 400px;
+        border: 1px solid #ccc;
+        background: #222;
+        flex-shrink: 0;
+      }
+      #canvas-container canvas {
+        display: block;
+      }
+      table {
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+      td, th {
+        border: 1px solid #ccc;
+        padding: 4px 10px;
+        text-align: left;
+      }
+      th {
+        background: #eee;
+        width: 140px;
+      }
+      #status {
+        color: #a00;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>GLB Inspector</h1>
+    <div id="buttons"></div>
+    <div id="layout">
+      <div id="canvas-container"></div>
+      <table id="info-table"></table>
+    </div>
+    <p id="status"></p>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
